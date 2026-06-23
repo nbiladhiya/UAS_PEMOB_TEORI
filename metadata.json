@@ -1,0 +1,6 @@
+{
+  "name": "Panduan Akademik Mahasiswa",
+  "description": "Aplikasi Panduan Akademik Mahasiswa dengan simulasi intents, recyclerview, drawer, dan navigasi Material Design 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
