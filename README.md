@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🌸 Bloomify
 
-# Run and deploy your AI Studio app
+Bloomify adalah aplikasi mobile berbasis **React Native** yang dirancang untuk menyediakan informasi akademik mahasiswa dalam satu platform yang cepat, praktis, dan mudah digunakan.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/f2c371b2-a75b-4ec9-8022-d724f3f53400
+## ✨ Deskripsi
 
-## Run Locally
+Bloomify menghadirkan pengalaman pengguna yang sederhana dan clean untuk membantu mahasiswa mengakses berbagai informasi akademik seperti mata kuliah, jadwal, profil, dan lokasi kampus dalam satu aplikasi terintegrasi.
 
-**Prerequisites:**  Node.js
+---
 
+## 🚀 Fitur Utama
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- 📊 Dashboard akademik mahasiswa
+- 📚 Katalog mata kuliah
+- 📝 Detail mata kuliah
+- 👤 Profil mahasiswa
+- 🧭 Navigasi aplikasi yang intuitif
+- 📍 Integrasi Google Maps untuk lokasi kampus
+
+---
+
+## 🛠️ Teknologi yang Digunakan
+
+- React Native
+- Node.js
+- REST API
+- Google Maps API
+
+---
+
+## ⚙️ Cara Menjalankan Project
+
+### 1. Install dependencies
+```bash
+npm install
